@@ -1,0 +1,23 @@
+{
+  "BTCUSD": {
+    "symbol": "BTCUSD",
+    "model_type": "hybrid_ts",
+    "train_start": "2024-01-02",
+    "train_end": "2024-08-30",
+    "last_prediction_end": "2024-08-30",
+    "trained_at": "2026-05-14T10:04:50.208745",
+    "n_train_samples": 25892,
+    "metrics": {
+      "accuracy": 0.6786481734713812,
+      "precision": 0.6836248012718601,
+      "recall": 0.6695212144803425,
+      "f1": 0.6764995083579154,
+      "directional_hit_rate": 0.6786481734713812,
+      "simulated_pnl": -34887.22593000006,
+      "n_test": 5119
+    },
+    "features_path": "data\\features_BTCUSD.csv",
+    "model_dir": "models/saved\\BTCUSD",
+    "retrain_count": 0
+  }
+}

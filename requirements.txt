@@ -1,0 +1,38 @@
+# ============================================================
+# Algo Trading Bot — Python Dependencies (Delta Exchange India)
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# --- Core data handling ---
+pandas>=2.0
+numpy>=1.24
+
+# --- Technical indicators ---
+ta>=0.11                    # Technical Analysis library (RSI, BB, ATR…)
+
+# --- Machine learning ---
+scikit-learn>=1.3
+lightgbm>=4.0
+xgboost>=2.0
+joblib>=1.3                 # Model serialization
+
+# --- Plotting & analysis ---
+matplotlib>=3.7
+seaborn>=0.12
+
+# --- Delta Exchange India API ---
+delta-rest-client>=1.0      # Official Delta Exchange Python SDK
+requests>=2.31
+
+# --- Configuration ---
+pyyaml>=6.0                 # Read settings.yaml
+
+# --- Database ---
+# sqlite3 is built-in, no extra package needed
+
+# --- Scheduling (live trading loop) ---
+schedule>=1.2
+
+# --- Utilities ---
+tqdm>=4.65                  # Progress bars
+websocket-client>=1.6       # For Delta WebSocket feeds

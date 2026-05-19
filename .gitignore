@@ -1,0 +1,26 @@
+# Secrets — NEVER commit
+config/secrets.yaml
+
+# Data files
+data/
+*.db
+
+# Saved models
+models/saved/*.joblib
+models/saved/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
